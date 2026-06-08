@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Environment variables
+.env
+
+# VS Code
+.vscode/
+
+# Kiro
+.kiro/
+
+# Node
+node_modules/
+
+# Logs
+*.log
